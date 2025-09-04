@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Style Example</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #4dbb8d, #e0e0e0);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        header {
+            width: 100%;
+            background: linear-gradient(135deg, #d9dde2, #97b1ba);
+            padding: 15px 40px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+
+        nav.heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo img {
+            height: 60px;
+            width: auto;
+            border-radius: 30px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li {
+            display: inline-block;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 600;
+            color: rgb(236, 225, 225);
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #ffeb3b;
+            transform: scale(1.1);
+            text-decoration: underline;
+        }
+
+        .container {
+            display: flex;
+            gap: 80px;
+            align-items: center;
+            text-align: center;
+        }
+
+        .container img {
+            width: 280px;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25),
+                0 6px 6px rgba(0, 0, 0, 0.22);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .container img:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 14px 28px rgba(0, 0, 0, 0.35),
+                0 10px 10px rgba(0, 0, 0, 0.25);
+        }
+
+        .login {
+            font-size: 18px;
+            font-weight: 500;
+            color: #333;
+        }
+
+        .login a {
+            text-decoration: none;
+        }
+
+        .login button {
+            margin-top: 20px;
+            padding: 12px 35px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            background: linear-gradient(145deg, #bde217, #1c76e4);
+            color: white;
+            box-shadow: 0 6px 0 #155fa8, 0 8px 20px rgba(0, 0, 0, 0.3);
+            transition: all 0.2s ease-in-out;
+        }
+
+        .login button:hover {
+            background: linear-gradient(145deg, #4280af, #8ca2b1);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 0 #155fa8, 0 12px 24px rgba(0, 0, 0, 0.35);
+        }
+
+        .login button:active {
+            transform: translateY(3px);
+            box-shadow: 0 3px 0 #8aa2bb, 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="heading">
+            <div class="logo">
+                <img src="https://static.vecteezy.com/system/resources/previews/020/064/200/non_2x/abc-letter-royalty-mandala-shape-logo-abc-brush-art-logo-abc-logo-for-a-company-business-and-commercial-use-vector.jpg"
+                    alt="" height=123px width="123px">
+
+            </div>
+            <ul>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <img src="https://www.shutterstock.com/image-vector/professional-archer-archering-good-posing-600nw-1400040440.jpg"
+            alt="">
+        <p class="login">
+            If you want to Log-in, press <br>
+            <a href="index2.html" target="_blank"><button>Shoot</button></a>
+        </p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGFOH20xwNXaM-xWD2m8L0Rj5uYK0t_lBpIg&s" alt="">
+    </div>
+</body>
+
+</html>
